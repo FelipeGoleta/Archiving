@@ -1,0 +1,95 @@
+## Core build artifacts
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+
+## Visual Studio workspace
+.vs/
+*.suo
+*.user
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+## Rider / JetBrains
+.idea/
+*.iml
+
+## ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+## NuGet
+*.nupkg
+*.snupkg
+# Uncomment if you ever have a local packages folder you don't want committed
+# packages/
+
+## Publish / deployment
+**/Properties/PublishProfiles/
+*.pubxml
+*.pubxml.user
+
+## Static web assets (Razor Pages / ASP.NET Core)
+**/obj/**/staticwebassets/
+**/obj/**/staticwebassets.development.json
+**/obj/**/staticwebassets.publish.json
+
+## LibMan (client-side libraries)
+wwwroot/lib/
+
+## Node / frontend (if applicable)
+node_modules/
+*.tsbuildinfo
+dist/
+
+## Logs / diagnostics
+*.log
+*.etl
+*.dmp
+
+## Coverage / test artifacts
+coverage/
+TestResult*/
+*.coverage
+*.coveragexml
+
+## Backup / patch / merge noise
+*.orig
+*.bak
+*.rej
+
+## Compiled symbols
+*.pdb
+*.mdb
+
+## Generated documentation
+docfx/_site/
+
+## Tooling caches
+.nuget/packages/ (do not ignore the global cache; keep default unless local)
+.vscode/
+*.svclog
+
+## OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Image optimization caches
+*.aps
+
+## Temporary
+$tf/
+[Tt]emp/
+~$*
+
+## Security / secrets
+# User secrets are stored outside the repo by default (no need to ignore)
+# If you ever place local-only overrides:
+appsettings.*.Local.json
+
+## Optional: uncomment to ignore local development settings
+# appsettings.Development.json
